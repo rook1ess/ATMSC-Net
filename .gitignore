@@ -1,0 +1,42 @@
+# 大数据集 (> 50M)
+data/cifar10.mat
+data/Animal.mat
+data/NUS.mat
+data/Caltech101-all_fea.mat
+data/aloi-100/
+
+# 模型权重
+checkpoints/
+
+# 实验产物
+grid_search_results/
+grid_search_results_NUS/
+grid_search_logs/
+experiment_results_NUS/
+ablation_results/
+results/
+results_NUS_blocks/
+tsne/
+
+# ESTMC 基线的 MATLAB 实验结果
+ESTMC/result_ESTMC/
+ESTMC/result_ESTMC_C2/
+ESTMC/dataset/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs (保留 logs/ 目录,但忽略未来生成的)
+*.tmp

@@ -1,0 +1,277 @@
+网格搜索 | Blocks: 1-10 | Datasets: ['BBCSport', 'HW', 'NGs'] | Epochs: 60
+开始时间: 20260111_083034
+
+======================================================================
+[BBCSport] Blocks=1, Epochs=60
+======================================================================
+Epoch  1/60 | Loss: 0.000619 | ACC:  35.48% | NMI:   8.05% | ARI:   5.45%
+Epoch  2/60 | Loss: 0.000616 | ACC:  38.79% | NMI:  10.61% | ARI:   6.87%
+Epoch  3/60 | Loss: 0.000612 | ACC:  40.62% | NMI:  12.54% | ARI:   8.18%
+Epoch  4/60 | Loss: 0.000609 | ACC:  41.36% | NMI:  13.17% | ARI:   8.67%
+Epoch  5/60 | Loss: 0.000606 | ACC:  39.52% | NMI:  12.52% | ARI:   8.00%
+Epoch  6/60 | Loss: 0.000602 | ACC:  44.85% | NMI:  16.07% | ARI:  11.07%
+Epoch  7/60 | Loss: 0.000599 | ACC:  40.81% | NMI:  14.88% | ARI:  10.08%
+Epoch  8/60 | Loss: 0.000597 | ACC:  40.44% | NMI:  15.99% | ARI:  11.05%
+Epoch  9/60 | Loss: 0.000594 | ACC:  42.28% | NMI:  19.34% | ARI:  13.22%
+Epoch 10/60 | Loss: 0.000591 | ACC:  41.91% | NMI:  19.90% | ARI:  13.97%
+Epoch 11/60 | Loss: 0.000589 | ACC:  42.83% | NMI:  22.22% | ARI:  15.56%
+Epoch 12/60 | Loss: 0.000587 | ACC:  42.10% | NMI:  22.91% | ARI:  14.69%
+Epoch 13/60 | Loss: 0.000585 | ACC:  43.01% | NMI:  24.41% | ARI:  16.37%
+Epoch 14/60 | Loss: 0.000583 | ACC:  43.20% | NMI:  25.22% | ARI:  17.06%
+Epoch 15/60 | Loss: 0.000581 | ACC:  44.67% | NMI:  27.41% | ARI:  18.98%
+Epoch 16/60 | Loss: 0.000580 | ACC:  45.22% | NMI:  27.56% | ARI:  19.24%
+Epoch 17/60 | Loss: 0.000578 | ACC:  45.77% | NMI:  28.90% | ARI:  20.05%
+Epoch 18/60 | Loss: 0.000577 | ACC:  46.14% | NMI:  28.99% | ARI:  19.56%
+Epoch 19/60 | Loss: 0.000576 | ACC:  46.51% | NMI:  29.68% | ARI:  19.90%
+Epoch 20/60 | Loss: 0.000574 | ACC:  46.88% | NMI:  29.77% | ARI:  20.40%
+Epoch 21/60 | Loss: 0.000573 | ACC:  47.24% | NMI:  30.22% | ARI:  20.79%
+Epoch 22/60 | Loss: 0.000572 | ACC:  48.53% | NMI:  31.59% | ARI:  22.49%
+Epoch 23/60 | Loss: 0.000572 | ACC:  50.00% | NMI:  33.31% | ARI:  23.78%
+Epoch 24/60 | Loss: 0.000571 | ACC:  50.92% | NMI:  33.80% | ARI:  24.88%
+Epoch 25/60 | Loss: 0.000570 | ACC:  53.12% | NMI:  35.86% | ARI:  26.54%
+Epoch 26/60 | Loss: 0.000569 | ACC:  57.35% | NMI:  36.27% | ARI:  28.22%
+Epoch 27/60 | Loss: 0.000569 | ACC:  54.78% | NMI:  36.48% | ARI:  27.97%
+Epoch 28/60 | Loss: 0.000568 | ACC:  55.88% | NMI:  36.75% | ARI:  28.48%
+Epoch 29/60 | Loss: 0.000567 | ACC:  65.44% | NMI:  43.94% | ARI:  39.68%
+Epoch 30/60 | Loss: 0.000567 | ACC:  65.99% | NMI:  44.44% | ARI:  40.16%
+Epoch 31/60 | Loss: 0.000566 | ACC:  67.83% | NMI:  47.20% | ARI:  42.70%
+Epoch 32/60 | Loss: 0.000566 | ACC:  69.12% | NMI:  47.82% | ARI:  44.13%
+Epoch 33/60 | Loss: 0.000565 | ACC:  71.14% | NMI:  51.73% | ARI:  47.69%
+Epoch 34/60 | Loss: 0.000565 | ACC:  72.24% | NMI:  52.64% | ARI:  49.31%
+Epoch 35/60 | Loss: 0.000564 | ACC:  74.08% | NMI:  54.73% | ARI:  52.08%
+Epoch 36/60 | Loss: 0.000564 | ACC:  76.10% | NMI:  57.07% | ARI:  54.84%
+Epoch 37/60 | Loss: 0.000563 | ACC:  78.68% | NMI:  60.16% | ARI:  58.44%
+Epoch 38/60 | Loss: 0.000563 | ACC:  79.04% | NMI:  60.74% | ARI:  58.67%
+Epoch 39/60 | Loss: 0.000562 | ACC:  80.33% | NMI:  63.29% | ARI:  60.67%
+Epoch 40/60 | Loss: 0.000562 | ACC:  80.88% | NMI:  64.49% | ARI:  61.64%
+Epoch 41/60 | Loss: 0.000561 | ACC:  81.25% | NMI:  66.08% | ARI:  62.68%
+Epoch 42/60 | Loss: 0.000561 | ACC:  81.62% | NMI:  66.86% | ARI:  63.41%
+Epoch 43/60 | Loss: 0.000560 | ACC:  81.80% | NMI:  67.33% | ARI:  63.76%
+Epoch 44/60 | Loss: 0.000560 | ACC:  81.62% | NMI:  68.26% | ARI:  63.99%
+Epoch 45/60 | Loss: 0.000559 | ACC:  81.62% | NMI:  68.26% | ARI:  63.99%
+Epoch 46/60 | Loss: 0.000559 | ACC:  81.80% | NMI:  68.61% | ARI:  64.44%
+Epoch 47/60 | Loss: 0.000558 | ACC:  82.54% | NMI:  68.37% | ARI:  65.08%
+Epoch 48/60 | Loss: 0.000558 | ACC:  82.72% | NMI:  69.00% | ARI:  65.43%
+Epoch 49/60 | Loss: 0.000558 | ACC:  82.90% | NMI:  69.48% | ARI:  65.82%
+Epoch 50/60 | Loss: 0.000557 | ACC:  82.72% | NMI:  69.00% | ARI:  65.43%
+Epoch 51/60 | Loss: 0.000557 | ACC:  83.27% | NMI:  69.28% | ARI:  66.23%
+Epoch 52/60 | Loss: 0.000557 | ACC:  83.46% | NMI:  69.61% | ARI:  66.48%
+Epoch 53/60 | Loss: 0.000556 | ACC:  83.46% | NMI:  69.75% | ARI:  66.63%
+Epoch 54/60 | Loss: 0.000556 | ACC:  83.46% | NMI:  70.02% | ARI:  66.83%
+Epoch 55/60 | Loss: 0.000556 | ACC:  83.46% | NMI:  70.19% | ARI:  66.98%
+Epoch 56/60 | Loss: 0.000556 | ACC:  83.27% | NMI:  69.55% | ARI:  66.40%
+Epoch 57/60 | Loss: 0.000555 | ACC:  83.27% | NMI:  69.55% | ARI:  66.40%
+Epoch 58/60 | Loss: 0.000555 | ACC:  83.27% | NMI:  69.55% | ARI:  66.40%
+Epoch 59/60 | Loss: 0.000555 | ACC:  83.46% | NMI:  69.65% | ARI:  66.68%
+Epoch 60/60 | Loss: 0.000555 | ACC:  83.46% | NMI:  69.65% | ARI:  66.68%
+>>> 最佳: Epoch 52, ACC=83.46%, NMI=69.61%, ARI=66.48%
+
+======================================================================
+[BBCSport] Blocks=2, Epochs=60
+======================================================================
+Epoch  1/60 | Loss: 0.000621 | ACC:  34.01% | NMI:   7.62% | ARI:   4.33%
+Epoch  2/60 | Loss: 0.000619 | ACC:  38.79% | NMI:  10.53% | ARI:   6.97%
+Epoch  3/60 | Loss: 0.000615 | ACC:  40.44% | NMI:  12.85% | ARI:   8.74%
+Epoch  4/60 | Loss: 0.000611 | ACC:  40.26% | NMI:  12.72% | ARI:   8.78%
+Epoch  5/60 | Loss: 0.000605 | ACC:  45.59% | NMI:  16.27% | ARI:  11.47%
+Epoch  6/60 | Loss: 0.000600 | ACC:  46.88% | NMI:  16.52% | ARI:  11.97%
+Epoch  7/60 | Loss: 0.000595 | ACC:  45.22% | NMI:  16.87% | ARI:  11.96%
+Epoch  8/60 | Loss: 0.000591 | ACC:  46.32% | NMI:  17.16% | ARI:  12.87%
+Epoch  9/60 | Loss: 0.000588 | ACC:  47.06% | NMI:  18.68% | ARI:  13.46%
+Epoch 10/60 | Loss: 0.000585 | ACC:  43.75% | NMI:  17.31% | ARI:  12.76%
+Epoch 11/60 | Loss: 0.000583 | ACC:  44.49% | NMI:  18.36% | ARI:  13.34%
+Epoch 12/60 | Loss: 0.000581 | ACC:  48.16% | NMI:  21.42% | ARI:  15.49%
+Epoch 13/60 | Loss: 0.000580 | ACC:  44.49% | NMI:  19.44% | ARI:  14.16%
+Epoch 14/60 | Loss: 0.000579 | ACC:  44.67% | NMI:  19.84% | ARI:  14.53%
+Epoch 15/60 | Loss: 0.000578 | ACC:  45.40% | NMI:  20.92% | ARI:  15.59%
+Epoch 16/60 | Loss: 0.000577 | ACC:  45.77% | NMI:  21.71% | ARI:  16.22%
+Epoch 17/60 | Loss: 0.000577 | ACC:  45.96% | NMI:  23.40% | ARI:  16.24%
+Epoch 18/60 | Loss: 0.000576 | ACC:  46.51% | NMI:  24.60% | ARI:  16.69%
+Epoch 19/60 | Loss: 0.000576 | ACC:  47.24% | NMI:  25.57% | ARI:  17.65%
+Epoch 20/60 | Loss: 0.000576 | ACC:  53.12% | NMI:  29.81% | ARI:  21.54%
+Epoch 21/60 | Loss: 0.000575 | ACC:  53.86% | NMI:  32.66% | ARI:  23.27%
+Epoch 22/60 | Loss: 0.000575 | ACC:  55.88% | NMI:  33.75% | ARI:  24.54%
+Epoch 23/60 | Loss: 0.000575 | ACC:  57.17% | NMI:  36.64% | ARI:  26.68%
+Epoch 24/60 | Loss: 0.000575 | ACC:  57.90% | NMI:  37.62% | ARI:  27.64%
+Epoch 25/60 | Loss: 0.000575 | ACC:  57.54% | NMI:  37.23% | ARI:  27.40%
+Epoch 26/60 | Loss: 0.000574 | ACC:  60.29% | NMI:  40.26% | ARI:  30.70%
+Epoch 27/60 | Loss: 0.000574 | ACC:  61.03% | NMI:  40.99% | ARI:  31.70%
+Epoch 28/60 | Loss: 0.000574 | ACC:  64.15% | NMI:  43.30% | ARI:  34.52%
+Epoch 29/60 | Loss: 0.000574 | ACC:  64.89% | NMI:  44.06% | ARI:  35.41%
+Epoch 30/60 | Loss: 0.000573 | ACC:  65.62% | NMI:  44.75% | ARI:  36.08%
+Epoch 31/60 | Loss: 0.000573 | ACC:  66.73% | NMI:  45.92% | ARI:  37.51%
+Epoch 32/60 | Loss: 0.000573 | ACC:  67.83% | NMI:  46.72% | ARI:  39.01%
+Epoch 33/60 | Loss: 0.000572 | ACC:  68.20% | NMI:  47.31% | ARI:  39.78%
+Epoch 34/60 | Loss: 0.000572 | ACC:  69.30% | NMI:  48.17% | ARI:  41.03%
+Epoch 35/60 | Loss: 0.000572 | ACC:  70.04% | NMI:  49.39% | ARI:  42.32%
+Epoch 36/60 | Loss: 0.000572 | ACC:  70.59% | NMI:  49.91% | ARI:  43.07%
+Epoch 37/60 | Loss: 0.000571 | ACC:  70.59% | NMI:  49.60% | ARI:  42.72%
+Epoch 38/60 | Loss: 0.000571 | ACC:  70.96% | NMI:  50.48% | ARI:  43.30%
+Epoch 39/60 | Loss: 0.000571 | ACC:  71.14% | NMI:  51.28% | ARI:  43.77%
+Epoch 40/60 | Loss: 0.000570 | ACC:  71.51% | NMI:  52.00% | ARI:  44.15%
+Epoch 41/60 | Loss: 0.000570 | ACC:  72.06% | NMI:  53.33% | ARI:  45.09%
+Epoch 42/60 | Loss: 0.000570 | ACC:  72.24% | NMI:  53.75% | ARI:  45.42%
+Epoch 43/60 | Loss: 0.000570 | ACC:  72.79% | NMI:  53.88% | ARI:  45.85%
+Epoch 44/60 | Loss: 0.000569 | ACC:  72.98% | NMI:  53.81% | ARI:  46.02%
+Epoch 45/60 | Loss: 0.000569 | ACC:  73.16% | NMI:  54.45% | ARI:  46.30%
+Epoch 46/60 | Loss: 0.000569 | ACC:  73.35% | NMI:  55.60% | ARI:  46.90%
+Epoch 47/60 | Loss: 0.000568 | ACC:  73.90% | NMI:  56.08% | ARI:  47.93%
+Epoch 48/60 | Loss: 0.000568 | ACC:  74.45% | NMI:  57.17% | ARI:  49.34%
+Epoch 49/60 | Loss: 0.000568 | ACC:  74.45% | NMI:  57.18% | ARI:  49.31%
+Epoch 50/60 | Loss: 0.000568 | ACC:  74.45% | NMI:  57.18% | ARI:  49.31%
+Epoch 51/60 | Loss: 0.000567 | ACC:  75.92% | NMI:  59.89% | ARI:  52.25%
+Epoch 52/60 | Loss: 0.000567 | ACC:  77.02% | NMI:  62.31% | ARI:  54.61%
+Epoch 53/60 | Loss: 0.000567 | ACC:  77.94% | NMI:  64.71% | ARI:  56.66%
+Epoch 54/60 | Loss: 0.000566 | ACC:  79.60% | NMI:  67.94% | ARI:  60.21%
+Epoch 55/60 | Loss: 0.000566 | ACC:  80.51% | NMI:  69.02% | ARI:  62.12%
+Epoch 56/60 | Loss: 0.000566 | ACC:  81.07% | NMI:  69.96% | ARI:  64.26%
+Epoch 57/60 | Loss: 0.000565 | ACC:  81.99% | NMI:  70.84% | ARI:  65.97%
+Epoch 58/60 | Loss: 0.000565 | ACC:  83.46% | NMI:  71.60% | ARI:  68.25%
+Epoch 59/60 | Loss: 0.000564 | ACC:  83.82% | NMI:  72.23% | ARI:  69.14%
+Epoch 60/60 | Loss: 0.000564 | ACC:  83.82% | NMI:  73.08% | ARI:  69.92%
+>>> 最佳: Epoch 59, ACC=83.82%, NMI=72.23%, ARI=69.14%
+
+======================================================================
+[BBCSport] Blocks=3, Epochs=60
+======================================================================
+Epoch  1/60 | Loss: 0.000620 | ACC:  34.01% | NMI:   8.15% | ARI:   5.10%
+Epoch  2/60 | Loss: 0.000616 | ACC:  34.93% | NMI:   9.31% | ARI:   6.00%
+Epoch  3/60 | Loss: 0.000607 | ACC:  35.29% | NMI:   9.42% | ARI:   6.20%
+Epoch  4/60 | Loss: 0.000598 | ACC:  36.40% | NMI:  10.20% | ARI:   7.20%
+Epoch  5/60 | Loss: 0.000590 | ACC:  36.58% | NMI:   9.97% | ARI:   6.90%
+Epoch  6/60 | Loss: 0.000584 | ACC:  36.58% | NMI:  11.24% | ARI:   7.89%
+Epoch  7/60 | Loss: 0.000580 | ACC:  37.50% | NMI:  11.97% | ARI:   8.15%
+Epoch  8/60 | Loss: 0.000578 | ACC:  37.13% | NMI:  11.09% | ARI:   7.72%
+Epoch  9/60 | Loss: 0.000576 | ACC:  37.68% | NMI:  12.10% | ARI:   8.00%
+Epoch 10/60 | Loss: 0.000576 | ACC:  37.50% | NMI:  12.17% | ARI:   8.07%
+Epoch 11/60 | Loss: 0.000575 | ACC:  38.05% | NMI:  14.40% | ARI:   8.14%
+Epoch 12/60 | Loss: 0.000575 | ACC:  38.79% | NMI:  15.45% | ARI:   9.06%
+Epoch 13/60 | Loss: 0.000575 | ACC:  38.42% | NMI:  15.42% | ARI:   8.77%
+Epoch 14/60 | Loss: 0.000575 | ACC:  40.26% | NMI:  17.95% | ARI:  10.46%
+Epoch 15/60 | Loss: 0.000575 | ACC:  40.07% | NMI:  18.60% | ARI:  10.60%
+Epoch 16/60 | Loss: 0.000575 | ACC:  40.81% | NMI:  19.75% | ARI:  11.21%
+Epoch 17/60 | Loss: 0.000575 | ACC:  41.54% | NMI:  20.31% | ARI:  11.90%
+Epoch 18/60 | Loss: 0.000574 | ACC:  42.46% | NMI:  20.94% | ARI:  12.59%
+Epoch 19/60 | Loss: 0.000574 | ACC:  43.20% | NMI:  21.52% | ARI:  13.07%
+Epoch 20/60 | Loss: 0.000574 | ACC:  43.38% | NMI:  20.01% | ARI:  12.80%
+Epoch 21/60 | Loss: 0.000574 | ACC:  44.30% | NMI:  20.82% | ARI:  13.35%
+Epoch 22/60 | Loss: 0.000573 | ACC:  44.67% | NMI:  21.44% | ARI:  13.53%
+Epoch 23/60 | Loss: 0.000573 | ACC:  46.88% | NMI:  23.20% | ARI:  15.65%
+Epoch 24/60 | Loss: 0.000573 | ACC:  47.24% | NMI:  23.21% | ARI:  15.29%
+Epoch 25/60 | Loss: 0.000572 | ACC:  47.98% | NMI:  25.61% | ARI:  17.35%
+Epoch 26/60 | Loss: 0.000572 | ACC:  50.92% | NMI:  28.83% | ARI:  20.65%
+Epoch 27/60 | Loss: 0.000571 | ACC:  53.12% | NMI:  31.91% | ARI:  22.74%
+Epoch 28/60 | Loss: 0.000570 | ACC:  57.17% | NMI:  36.26% | ARI:  26.05%
+Epoch 29/60 | Loss: 0.000569 | ACC:  60.29% | NMI:  39.99% | ARI:  30.03%
+Epoch 30/60 | Loss: 0.000568 | ACC:  61.21% | NMI:  53.66% | ARI:  43.70%
+Epoch 31/60 | Loss: 0.000568 | ACC:  82.35% | NMI:  63.62% | ARI:  61.78%
+Epoch 32/60 | Loss: 0.000567 | ACC:  82.35% | NMI:  65.55% | ARI:  63.83%
+Epoch 33/60 | Loss: 0.000566 | ACC:  83.46% | NMI:  68.13% | ARI:  66.12%
+Epoch 34/60 | Loss: 0.000565 | ACC:  88.60% | NMI:  75.30% | ARI:  75.72%
+Epoch 35/60 | Loss: 0.000564 | ACC:  88.97% | NMI:  76.06% | ARI:  76.51%
+Epoch 36/60 | Loss: 0.000563 | ACC:  89.52% | NMI:  78.07% | ARI:  77.08%
+Epoch 37/60 | Loss: 0.000562 | ACC:  89.71% | NMI:  78.73% | ARI:  77.52%
+Epoch 38/60 | Loss: 0.000562 | ACC:  90.99% | NMI:  80.86% | ARI:  81.24%
+Epoch 39/60 | Loss: 0.000561 | ACC:  91.54% | NMI:  81.72% | ARI:  82.34%
+Epoch 40/60 | Loss: 0.000560 | ACC:  70.77% | NMI:  82.33% | ARI:  70.55%
+Epoch 41/60 | Loss: 0.000560 | ACC:  70.96% | NMI:  82.68% | ARI:  70.96%
+Epoch 42/60 | Loss: 0.000559 | ACC:  71.51% | NMI:  83.08% | ARI:  71.43%
+Epoch 43/60 | Loss: 0.000559 | ACC:  92.83% | NMI:  84.69% | ARI:  85.53%
+Epoch 44/60 | Loss: 0.000558 | ACC:  92.83% | NMI:  84.69% | ARI:  85.53%
+Epoch 45/60 | Loss: 0.000558 | ACC:  93.75% | NMI:  86.16% | ARI:  88.25%
+Epoch 46/60 | Loss: 0.000557 | ACC:  93.75% | NMI:  86.16% | ARI:  88.25%
+Epoch 47/60 | Loss: 0.000557 | ACC:  93.75% | NMI:  86.16% | ARI:  88.25%
+Epoch 48/60 | Loss: 0.000556 | ACC:  93.75% | NMI:  86.16% | ARI:  88.25%
+Epoch 49/60 | Loss: 0.000556 | ACC:  94.49% | NMI:  87.38% | ARI:  90.08%
+Epoch 50/60 | Loss: 0.000556 | ACC:  94.49% | NMI:  87.53% | ARI:  90.49%
+Epoch 51/60 | Loss: 0.000555 | ACC:  94.67% | NMI:  87.74% | ARI:  90.65%
+Epoch 52/60 | Loss: 0.000555 | ACC:  95.04% | NMI:  88.22% | ARI:  90.97%
+Epoch 53/60 | Loss: 0.000555 | ACC:  95.40% | NMI:  89.15% | ARI:  91.69%
+Epoch 54/60 | Loss: 0.000554 | ACC:  95.22% | NMI:  88.89% | ARI:  91.53%
+Epoch 55/60 | Loss: 0.000554 | ACC:  95.77% | NMI:  89.91% | ARI:  92.84%
+Epoch 56/60 | Loss: 0.000554 | ACC:  96.14% | NMI:  90.79% | ARI:  93.99%
+Epoch 57/60 | Loss: 0.000554 | ACC:  96.51% | NMI:  91.32% | ARI:  94.34%
+Epoch 58/60 | Loss: 0.000553 | ACC:  96.69% | NMI:  91.82% | ARI:  94.92%
+Epoch 59/60 | Loss: 0.000553 | ACC:  96.69% | NMI:  91.82% | ARI:  94.92%
+Epoch 60/60 | Loss: 0.000553 | ACC:  96.88% | NMI:  92.07% | ARI:  95.11%
+>>> 最佳: Epoch 60, ACC=96.88%, NMI=92.07%, ARI=95.11%
+
+======================================================================
+[BBCSport] Blocks=4, Epochs=60
+======================================================================
+Epoch  1/60 | Loss: 0.000621 | ACC:  28.68% | NMI:   3.53% | ARI:   2.00%
+Epoch  2/60 | Loss: 0.000608 | ACC:  30.70% | NMI:   4.71% | ARI:   2.76%
+Epoch  3/60 | Loss: 0.000594 | ACC:  29.78% | NMI:   4.68% | ARI:   2.80%
+Epoch  4/60 | Loss: 0.000585 | ACC:  29.60% | NMI:   4.38% | ARI:   2.49%
+Epoch  5/60 | Loss: 0.000580 | ACC:  28.86% | NMI:   3.38% | ARI:   2.02%
+Epoch  6/60 | Loss: 0.000578 | ACC:  28.68% | NMI:   3.90% | ARI:   2.57%
+Epoch  7/60 | Loss: 0.000577 | ACC:  28.12% | NMI:   3.23% | ARI:   1.64%
+Epoch  8/60 | Loss: 0.000578 | ACC:  29.23% | NMI:   4.52% | ARI:   2.67%
+Epoch  9/60 | Loss: 0.000578 | ACC:  30.33% | NMI:   5.78% | ARI:   3.21%
+Epoch 10/60 | Loss: 0.000579 | ACC:  29.78% | NMI:   4.61% | ARI:   2.61%
+Epoch 11/60 | Loss: 0.000579 | ACC:  32.17% | NMI:   7.59% | ARI:   4.87%
+Epoch 12/60 | Loss: 0.000580 | ACC:  31.99% | NMI:   9.04% | ARI:   5.77%
+Epoch 13/60 | Loss: 0.000580 | ACC:  31.62% | NMI:   6.83% | ARI:   4.11%
+Epoch 14/60 | Loss: 0.000580 | ACC:  33.64% | NMI:   9.76% | ARI:   6.58%
+Epoch 15/60 | Loss: 0.000580 | ACC:  34.38% | NMI:   9.94% | ARI:   7.09%
+Epoch 16/60 | Loss: 0.000580 | ACC:  34.38% | NMI:  10.94% | ARI:   8.07%
+Epoch 17/60 | Loss: 0.000579 | ACC:  39.89% | NMI:  15.51% | ARI:  11.43%
+Epoch 18/60 | Loss: 0.000579 | ACC:  40.62% | NMI:  16.67% | ARI:  12.10%
+Epoch 19/60 | Loss: 0.000579 | ACC:  44.30% | NMI:  19.31% | ARI:  15.75%
+Epoch 20/60 | Loss: 0.000578 | ACC:  47.79% | NMI:  22.28% | ARI:  18.43%
+Epoch 21/60 | Loss: 0.000578 | ACC:  52.76% | NMI:  27.27% | ARI:  22.75%
+Epoch 22/60 | Loss: 0.000577 | ACC:  51.65% | NMI:  31.17% | ARI:  22.97%
+Epoch 23/60 | Loss: 0.000576 | ACC:  54.60% | NMI:  34.66% | ARI:  25.02%
+Epoch 24/60 | Loss: 0.000575 | ACC:  58.46% | NMI:  37.65% | ARI:  28.26%
+Epoch 25/60 | Loss: 0.000575 | ACC:  60.29% | NMI:  39.57% | ARI:  30.13%
+Epoch 26/60 | Loss: 0.000574 | ACC:  67.83% | NMI:  46.78% | ARI:  39.05%
+Epoch 27/60 | Loss: 0.000573 | ACC:  74.82% | NMI:  56.70% | ARI:  51.32%
+Epoch 28/60 | Loss: 0.000572 | ACC:  79.23% | NMI:  61.96% | ARI:  59.27%
+Epoch 29/60 | Loss: 0.000571 | ACC:  82.54% | NMI:  66.37% | ARI:  64.58%
+Epoch 30/60 | Loss: 0.000570 | ACC:  85.66% | NMI:  69.16% | ARI:  68.48%
+Epoch 31/60 | Loss: 0.000569 | ACC:  87.87% | NMI:  73.26% | ARI:  72.45%
+Epoch 32/60 | Loss: 0.000567 | ACC:  88.60% | NMI:  74.09% | ARI:  74.08%
+Epoch 33/60 | Loss: 0.000566 | ACC:  90.07% | NMI:  78.09% | ARI:  77.84%
+Epoch 34/60 | Loss: 0.000565 | ACC:  91.36% | NMI:  80.43% | ARI:  80.27%
+Epoch 35/60 | Loss: 0.000564 | ACC:  91.73% | NMI:  81.77% | ARI:  80.75%
+Epoch 36/60 | Loss: 0.000564 | ACC:  92.65% | NMI:  84.42% | ARI:  83.25%
+Epoch 37/60 | Loss: 0.000563 | ACC:  94.49% | NMI:  87.38% | ARI:  87.83%
+Epoch 38/60 | Loss: 0.000562 | ACC:  94.49% | NMI:  87.38% | ARI:  87.83%
+Epoch 39/60 | Loss: 0.000562 | ACC:  93.93% | NMI:  86.71% | ARI:  86.93%
+Epoch 40/60 | Loss: 0.000561 | ACC:  94.30% | NMI:  87.30% | ARI:  87.43%
+Epoch 41/60 | Loss: 0.000561 | ACC:  94.49% | NMI:  88.01% | ARI:  87.99%
+Epoch 42/60 | Loss: 0.000560 | ACC:  94.49% | NMI:  87.64% | ARI:  87.96%
+Epoch 43/60 | Loss: 0.000560 | ACC:  96.51% | NMI:  91.02% | ARI:  91.49%
+Epoch 44/60 | Loss: 0.000559 | ACC:  95.04% | NMI:  88.53% | ARI:  88.87%
+Epoch 45/60 | Loss: 0.000559 | ACC:  95.22% | NMI:  88.79% | ARI:  89.18%
+Epoch 46/60 | Loss: 0.000558 | ACC:  95.04% | NMI:  88.53% | ARI:  88.87%
+Epoch 47/60 | Loss: 0.000558 | ACC:  95.04% | NMI:  89.15% | ARI:  88.79%
+Epoch 48/60 | Loss: 0.000558 | ACC:  97.06% | NMI:  92.11% | ARI:  93.62%
+Epoch 49/60 | Loss: 0.000557 | ACC:  97.61% | NMI:  93.11% | ARI:  94.61%
+Epoch 50/60 | Loss: 0.000557 | ACC:  97.61% | NMI:  93.11% | ARI:  94.61%
+Epoch 51/60 | Loss: 0.000557 | ACC:  97.98% | NMI:  93.92% | ARI:  95.69%
+Epoch 52/60 | Loss: 0.000557 | ACC:  97.79% | NMI:  93.85% | ARI:  95.26%
+Epoch 53/60 | Loss: 0.000556 | ACC:  97.79% | NMI:  93.85% | ARI:  95.26%
+Epoch 54/60 | Loss: 0.000556 | ACC:  97.98% | NMI:  94.18% | ARI:  95.59%
+Epoch 55/60 | Loss: 0.000556 | ACC:  98.35% | NMI:  95.12% | ARI:  96.68%
+Epoch 56/60 | Loss: 0.000555 | ACC:  98.53% | NMI:  95.67% | ARI:  97.23%
+Epoch 57/60 | Loss: 0.000555 | ACC:  98.53% | NMI:  95.67% | ARI:  97.23%
+Epoch 58/60 | Loss: 0.000555 | ACC:  98.71% | NMI:  96.39% | ARI:  97.79%
+Epoch 59/60 | Loss: 0.000554 | ACC:  98.71% | NMI:  96.39% | ARI:  97.79%
+Epoch 60/60 | Loss: 0.000554 | ACC:  98.71% | NMI:  96.39% | ARI:  97.79%
+>>> 最佳: Epoch 58, ACC=98.71%, NMI=96.39%, ARI=97.79%
+
+======================================================================
+[BBCSport] Blocks=5, Epochs=60
+======================================================================
+Epoch  1/60 | Loss: 0.000619 | ACC:  30.15% | NMI:   3.55% | ARI:   2.18%
+Epoch  2/60 | Loss: 0.000595 | ACC:  28.86% | NMI:   3.53% | ARI:   1.96%
+Epoch  3/60 | Loss: 0.000582 | ACC:  30.33% | NMI:   4.07% | ARI:   2.56%
+Epoch  4/60 | Loss: 0.000578 | ACC:  28.31% | NMI:   3.48% | ARI:   1.84%
+Epoch  5/60 | Loss: 0.000578 | ACC:  29.41% | NMI:   4.48% | ARI:   2.48%
+Epoch  6/60 | Loss: 0.000579 | ACC:  27.76% | NMI:   3.96% | ARI:   1.91%
+Epoch  7/60 | Loss: 0.000580 | ACC:  32.17% | NMI:   5.05% | ARI:   3.35%
+Epoch  8/60 | Loss: 0.000581 | ACC:  31.07% | NMI:   6.65% | ARI:   4.00%
+Epoch  9/60 | Loss: 0.000581 | ACC:  32.17% | NMI:   7.49% | ARI:   4.50%
+Epoch 10/60 | Loss: 0.000582 | ACC:  34.56% | NMI:   7.59% | ARI:   5.29%
+Epoch 11/60 | Loss: 0.000582 | ACC:  35.11% | NMI:   9.48% | ARI:   7.41%
